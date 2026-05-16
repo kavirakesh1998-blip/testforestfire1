@@ -1,0 +1,39 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/rakesh/ros2_ws/build/turtlesim_catch_them_all",
+        "/home/rakesh/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws/build/my_py_pkg",
+        "/home/rakesh/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/actions_py",
+        "/home/rakesh/ros2_ws1/install/actions_py/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/lifecycle_py",
+        "/home/rakesh/ros2_ws1/install/lifecycle_py/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/executors_py",
+        "/home/rakesh/ros2_ws1/install/executors_py/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/components_py",
+        "/home/rakesh/ros2_ws1/install/components_py/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/rakesh/ros2_ws/build/turtlesim_catch_them_all",
+        "/home/rakesh/ros2_ws/install/turtlesim_catch_them_all/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws/build/my_py_pkg",
+        "/home/rakesh/ros2_ws/install/my_py_pkg/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/actions_py",
+        "/home/rakesh/ros2_ws1/install/actions_py/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/install/my_robot_interfaces/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/lifecycle_py",
+        "/home/rakesh/ros2_ws1/install/lifecycle_py/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/executors_py",
+        "/home/rakesh/ros2_ws1/install/executors_py/lib/python3.12/site-packages",
+        "/home/rakesh/ros2_ws1/build/components_py",
+        "/home/rakesh/ros2_ws1/install/components_py/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}
